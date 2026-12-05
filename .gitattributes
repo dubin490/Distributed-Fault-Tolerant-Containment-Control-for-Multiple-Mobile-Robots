@@ -1,0 +1,7 @@
+# Preserve the source bytes recorded by the provenance SHA-256 manifest.
+*.m -text
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.slx binary
+*.mat binary

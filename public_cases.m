@@ -1,0 +1,16 @@
+function cases = public_cases()
+%PUBLIC_CASES Published experiments and their independent model folders.
+root = fileparts(mfilename('fullpath'));
+names = ["proposed","qian_nominal","qian_ftc", ...
+    "sampling_0p001","sampling_0p006","sampling_0p016"];
+folders = ["proposed","qian_nominal","qian_ftc", ...
+    "sampling_comparison/Ts_0p001","sampling_comparison/Ts_0p006", ...
+    "sampling_comparison/Ts_0p016"];
+periods = [0.012,0.012,0.012,0.001,0.006,0.016];
+counts = [7,3,101,7,7,7];
+for k = 1:numel(names)
+    cases(k) = struct('name',names(k),'folder',fullfile(root,folders(k)), ...
+        'samplingPeriod',periods(k),'controllerStates',counts(k), ...
+        'resultFile',fullfile(root,'data',names(k),'recorded_data.mat')); %#ok<AGROW>
+end
+end

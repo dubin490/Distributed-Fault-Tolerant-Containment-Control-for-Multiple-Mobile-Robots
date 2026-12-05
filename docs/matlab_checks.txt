@@ -1,0 +1,11 @@
+MATLAB release: 2026a
+Code Analyzer: 110 MATLAB files checked; 531 total messages (including inherited style warnings).
+proposed: 13 S-functions resolved locally; 4 sampled holds; T_s=0.012; ode45, maxstep=.001, RelTol=1e-5, AbsTol=auto.
+qian_nominal: 13 S-functions resolved locally; 4 sampled holds; T_s=0.012; ode45, maxstep=.001, RelTol=1e-5, AbsTol=auto.
+qian_ftc: 13 S-functions resolved locally; 4 sampled holds; T_s=0.012; ode45, maxstep=.001, RelTol=1e-5, AbsTol=auto.
+sampling_0p001: 13 S-functions resolved locally; 4 sampled holds; T_s=0.001; ode45, maxstep=.001, RelTol=1e-5, AbsTol=auto.
+sampling_0p006: 13 S-functions resolved locally; 4 sampled holds; T_s=0.006; ode45, maxstep=.001, RelTol=1e-5, AbsTol=auto.
+sampling_0p016: 13 S-functions resolved locally; 4 sampled holds; T_s=0.016; ode45, maxstep=.001, RelTol=1e-5, AbsTol=auto.
+Proposed F1 static product scan: MATLAB, HDL Verifier, Simulink, Simulink Real-Time, Stateflow.
+Required files for proposed F1: 1.
+No simulation, model compilation/update, or source-model save was performed.

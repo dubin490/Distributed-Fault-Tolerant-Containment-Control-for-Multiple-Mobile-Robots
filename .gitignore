@@ -1,0 +1,25 @@
+# MATLAB/Simulink generated files
+*.asv
+*.slxc
+*.slx.autosave
+*.slx.r20*
+*.mex*
+slprj/
+*_grt_rtw/
+*_ert_rtw/
+codegen/
+work/
+matlab_crash_dump*
+# Generated data and figures; keep README and reference metric CSV files.
+/data/*/recorded_data.mat
+/data/*/*.partial.mat
+/data/*/sources/
+/data/*/provenance.mat
+/plotting/output/
+/output/
+*.mp4
+*.avi
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

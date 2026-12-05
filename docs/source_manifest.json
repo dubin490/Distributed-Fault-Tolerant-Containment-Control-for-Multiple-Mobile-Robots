@@ -1,0 +1,492 @@
+[
+  {
+    "file": "proposed/model.slx",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-07-23_v1.0/model.slx",
+    "sha256": "268b127a3b1d8df6401ea1298a3ff97677c30a5d700b3fe0ac80cf94da896f18"
+  },
+  {
+    "file": "proposed/leader.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-07-23_v1.0/leader.m",
+    "sha256": "34e849824b890a970ce1f28623fe0a90ce055bf7ac2fe9223c84d197fde48b36"
+  },
+  {
+    "file": "proposed/paper3_sampling_period.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-07-23_v1.0/paper3_sampling_period.m",
+    "sha256": "71022292c9654d7bd6e6f8c1ca46b0eb905b838c435947dd9373e1c6cf77aa20"
+  },
+  {
+    "file": "proposed/controller_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-07-23_v1.0/controller_F1.m",
+    "sha256": "af2f579c31aadcc24dd81d27c596cbc4517954ee82db8e92479b63f7bea8f9cf"
+  },
+  {
+    "file": "proposed/controller_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-07-23_v1.0/controller_F2.m",
+    "sha256": "33d3d04fa56899b969ffe4725d4f773ad6921b0187caeea9ebe22d7ebe7e3072"
+  },
+  {
+    "file": "proposed/controller_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-07-23_v1.0/controller_F3.m",
+    "sha256": "7911f6c56b655c22a0d208cc9a279bf9e019bbd219627046a117cf9cedb9d504"
+  },
+  {
+    "file": "proposed/controller_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-07-23_v1.0/controller_F4.m",
+    "sha256": "9784d7dc1c3469f67f47c5db85d711d380b12f50fb0d632e67d77081c523c131"
+  },
+  {
+    "file": "proposed/estimator_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-07-23_v1.0/estimator_F1.m",
+    "sha256": "0a63b0af2374836ae31189333e068e991f3b8000fd5a1c82fab94ba871ee8366"
+  },
+  {
+    "file": "proposed/estimator_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-07-23_v1.0/estimator_F2.m",
+    "sha256": "50d2b660a6df5d24aead3c7954e57d6d6e8fd4e30ffbddfc9a488bd55fe122e1"
+  },
+  {
+    "file": "proposed/estimator_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-07-23_v1.0/estimator_F3.m",
+    "sha256": "0e42589aac64fe541ac599d14a3df387f50d14cc661497954401208ec128d008"
+  },
+  {
+    "file": "proposed/estimator_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-07-23_v1.0/estimator_F4.m",
+    "sha256": "e49fd4098ed9823fd48e8d65503689a938b1bcbc3223d6e8fa0b24e7b524e4fa"
+  },
+  {
+    "file": "proposed/system_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-07-23_v1.0/system_F1.m",
+    "sha256": "634aa07f34afd521ff62ce5324f4e294ca5e933076cbe033d1ab141fa8a32894"
+  },
+  {
+    "file": "proposed/system_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-07-23_v1.0/system_F2.m",
+    "sha256": "688839942ce61ca605e7102accc942e08704850dec18bf77e4d9c08dbb33e395"
+  },
+  {
+    "file": "proposed/system_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-07-23_v1.0/system_F3.m",
+    "sha256": "bbbeb0f1a0294ac40c11e5171fc7a1b136d09b1d1b897856daf732326db0e700"
+  },
+  {
+    "file": "proposed/system_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-07-23_v1.0/system_F4.m",
+    "sha256": "6e1f0c2de5746f858dcec94bef2da185a6a3038fca87bfef6a3474c815a52bbd"
+  },
+  {
+    "file": "proposed/paper3_plot_run.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-07-23_v1.0/paper3_plot_run.m",
+    "sha256": "1487cf46f1d1ed2197ad1faea9bcb866571b3255e6b4c1ac8e27bdddcdc268ba"
+  },
+  {
+    "file": "qian_nominal/model.slx",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/model.slx",
+    "sha256": "c7bf68b3ff7e40760aeaa9d859b3edcb7a7b6789022b8f8ea164177113c130fa"
+  },
+  {
+    "file": "qian_nominal/leader.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/leader.m",
+    "sha256": "34e849824b890a970ce1f28623fe0a90ce055bf7ac2fe9223c84d197fde48b36"
+  },
+  {
+    "file": "qian_nominal/paper3_sampling_period.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/paper3_sampling_period.m",
+    "sha256": "71022292c9654d7bd6e6f8c1ca46b0eb905b838c435947dd9373e1c6cf77aa20"
+  },
+  {
+    "file": "qian_nominal/controller_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/controller_F1.m",
+    "sha256": "22bb36c2f6e4ef402726f42237e87d51eebc32ed22477684bfdb7bd6abfa8130"
+  },
+  {
+    "file": "qian_nominal/controller_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/controller_F2.m",
+    "sha256": "9e2741031c078867c22233e6aac07a0c9ebc990e3a9d163a3b35fc5aa1b68d2b"
+  },
+  {
+    "file": "qian_nominal/controller_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/controller_F3.m",
+    "sha256": "5bf98cc9309a644cef0db14cab7b4cf8dad3d3fd1b8037b8b675bb95799789e9"
+  },
+  {
+    "file": "qian_nominal/controller_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/controller_F4.m",
+    "sha256": "69715fd2a294be3f9af0e682e69e16d0c04ba77b597ba0f67b2f34ff53169afd"
+  },
+  {
+    "file": "qian_nominal/estimator_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/estimator_F1.m",
+    "sha256": "9e9d477ed36f0ddeda9eae09b74c7bd23d5a444e0056fab7cd33a0a95c3cde40"
+  },
+  {
+    "file": "qian_nominal/estimator_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/estimator_F2.m",
+    "sha256": "2fe133c1d49ce4367a50032cae62d11692ca38e414f0220f6944e45d5f65f0ae"
+  },
+  {
+    "file": "qian_nominal/estimator_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/estimator_F3.m",
+    "sha256": "e81817fc6e4b0ffd75127eed00cf887eddb5cdddd5ed247a75494eb4d8d2e7ad"
+  },
+  {
+    "file": "qian_nominal/estimator_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/estimator_F4.m",
+    "sha256": "ac3f4b61964365cfd967bdefdababc2f2ae7c3b30417206019f9c4613b95a8f1"
+  },
+  {
+    "file": "qian_nominal/system_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/system_F1.m",
+    "sha256": "40352952053ca604f4271d6aaab7dd6284db02ab6a5e8bf5d3db81e4dd890391"
+  },
+  {
+    "file": "qian_nominal/system_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/system_F2.m",
+    "sha256": "1a26f0d792a9db3b01d037c4d25623b0af140fc9c83241cdc24865ab9a0781ec"
+  },
+  {
+    "file": "qian_nominal/system_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/system_F3.m",
+    "sha256": "38f7163c61d811c767d13236e9e23971bfb109026ccb57f317a7406f3c3168b6"
+  },
+  {
+    "file": "qian_nominal/system_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/system_F4.m",
+    "sha256": "c604ec33c95c707ce6113b2e59d2bc3331e94a2916d4fb482409191574c12067"
+  },
+  {
+    "file": "qian_nominal/paper3_plot_run.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/paper3_plot_run.m",
+    "sha256": "93dda590ccc959556d87103ae70f759c85793d7e1d3838d40f16a42933e5bd66"
+  },
+  {
+    "file": "qian_nominal/assert_no_fault_case.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_actuator_fault/assert_no_fault_case.m",
+    "sha256": "63d1181d4c4a16e810d66d8f5be3fa2b6422f5eac56f24af90e49d23f50d8ffc"
+  },
+  {
+    "file": "qian_ftc/model.slx",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/model.slx",
+    "sha256": "ccd62632243b947837febe6e3e3d3e775140aac94394e0ed73268f4a2977dd70"
+  },
+  {
+    "file": "qian_ftc/leader.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/leader.m",
+    "sha256": "34e849824b890a970ce1f28623fe0a90ce055bf7ac2fe9223c84d197fde48b36"
+  },
+  {
+    "file": "qian_ftc/paper3_sampling_period.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/paper3_sampling_period.m",
+    "sha256": "71022292c9654d7bd6e6f8c1ca46b0eb905b838c435947dd9373e1c6cf77aa20"
+  },
+  {
+    "file": "qian_ftc/controller_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/controller_F1.m",
+    "sha256": "a39912f6c5f615da3cd3063709903e8deb80c3dac47a1d6ce866f478932db0a8"
+  },
+  {
+    "file": "qian_ftc/controller_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/controller_F2.m",
+    "sha256": "7a665c5e7a25e4922afb19ee6a5f8bb96962bcce0022d5cac45343738b0da9d4"
+  },
+  {
+    "file": "qian_ftc/controller_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/controller_F3.m",
+    "sha256": "3df8792b584edbeb2d324cc4ba7e8dba3537a92f0ada37e2f8fe33ad26ffba67"
+  },
+  {
+    "file": "qian_ftc/controller_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/controller_F4.m",
+    "sha256": "cc4fed7026e784c142f04db899bfb281817763e0b980f2c8581a4bf459e11fc3"
+  },
+  {
+    "file": "qian_ftc/estimator_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/estimator_F1.m",
+    "sha256": "9e9d477ed36f0ddeda9eae09b74c7bd23d5a444e0056fab7cd33a0a95c3cde40"
+  },
+  {
+    "file": "qian_ftc/estimator_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/estimator_F2.m",
+    "sha256": "2fe133c1d49ce4367a50032cae62d11692ca38e414f0220f6944e45d5f65f0ae"
+  },
+  {
+    "file": "qian_ftc/estimator_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/estimator_F3.m",
+    "sha256": "e81817fc6e4b0ffd75127eed00cf887eddb5cdddd5ed247a75494eb4d8d2e7ad"
+  },
+  {
+    "file": "qian_ftc/estimator_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/estimator_F4.m",
+    "sha256": "ac3f4b61964365cfd967bdefdababc2f2ae7c3b30417206019f9c4613b95a8f1"
+  },
+  {
+    "file": "qian_ftc/system_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/system_F1.m",
+    "sha256": "40352952053ca604f4271d6aaab7dd6284db02ab6a5e8bf5d3db81e4dd890391"
+  },
+  {
+    "file": "qian_ftc/system_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/system_F2.m",
+    "sha256": "1a26f0d792a9db3b01d037c4d25623b0af140fc9c83241cdc24865ab9a0781ec"
+  },
+  {
+    "file": "qian_ftc/system_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/system_F3.m",
+    "sha256": "38f7163c61d811c767d13236e9e23971bfb109026ccb57f317a7406f3c3168b6"
+  },
+  {
+    "file": "qian_ftc/system_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/system_F4.m",
+    "sha256": "c604ec33c95c707ce6113b2e59d2bc3331e94a2916d4fb482409191574c12067"
+  },
+  {
+    "file": "qian_ftc/paper3_plot_run.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/paper3_plot_run.m",
+    "sha256": "18efda278556e576efff64f7bfed3e81723e5abf677780fa9908a9dba6a76aad"
+  },
+  {
+    "file": "qian_ftc/assert_no_fault_case.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-16_qian_ftc/assert_no_fault_case.m",
+    "sha256": "fc96e38154951481fea1f06e10687d0da5f9fada9c01d01e3780ee2e5279f55c"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p001/model.slx",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/D_Ts_0p001_delta1/model.slx",
+    "sha256": "268b127a3b1d8df6401ea1298a3ff97677c30a5d700b3fe0ac80cf94da896f18"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p001/leader.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/D_Ts_0p001_delta1/leader.m",
+    "sha256": "34e849824b890a970ce1f28623fe0a90ce055bf7ac2fe9223c84d197fde48b36"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p001/paper3_sampling_period.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/D_Ts_0p001_delta1/paper3_sampling_period.m",
+    "sha256": "3679633dc8b77a031aa5b90eec4e00ffcf325548628865d47f9a015dac663bff"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p001/controller_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/D_Ts_0p001_delta1/controller_F1.m",
+    "sha256": "af2f579c31aadcc24dd81d27c596cbc4517954ee82db8e92479b63f7bea8f9cf"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p001/controller_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/D_Ts_0p001_delta1/controller_F2.m",
+    "sha256": "33d3d04fa56899b969ffe4725d4f773ad6921b0187caeea9ebe22d7ebe7e3072"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p001/controller_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/D_Ts_0p001_delta1/controller_F3.m",
+    "sha256": "7911f6c56b655c22a0d208cc9a279bf9e019bbd219627046a117cf9cedb9d504"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p001/controller_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/D_Ts_0p001_delta1/controller_F4.m",
+    "sha256": "9784d7dc1c3469f67f47c5db85d711d380b12f50fb0d632e67d77081c523c131"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p001/estimator_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/D_Ts_0p001_delta1/estimator_F1.m",
+    "sha256": "0a63b0af2374836ae31189333e068e991f3b8000fd5a1c82fab94ba871ee8366"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p001/estimator_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/D_Ts_0p001_delta1/estimator_F2.m",
+    "sha256": "50d2b660a6df5d24aead3c7954e57d6d6e8fd4e30ffbddfc9a488bd55fe122e1"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p001/estimator_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/D_Ts_0p001_delta1/estimator_F3.m",
+    "sha256": "0e42589aac64fe541ac599d14a3df387f50d14cc661497954401208ec128d008"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p001/estimator_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/D_Ts_0p001_delta1/estimator_F4.m",
+    "sha256": "e49fd4098ed9823fd48e8d65503689a938b1bcbc3223d6e8fa0b24e7b524e4fa"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p001/system_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/D_Ts_0p001_delta1/system_F1.m",
+    "sha256": "634aa07f34afd521ff62ce5324f4e294ca5e933076cbe033d1ab141fa8a32894"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p001/system_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/D_Ts_0p001_delta1/system_F2.m",
+    "sha256": "688839942ce61ca605e7102accc942e08704850dec18bf77e4d9c08dbb33e395"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p001/system_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/D_Ts_0p001_delta1/system_F3.m",
+    "sha256": "bbbeb0f1a0294ac40c11e5171fc7a1b136d09b1d1b897856daf732326db0e700"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p001/system_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/D_Ts_0p001_delta1/system_F4.m",
+    "sha256": "6e1f0c2de5746f858dcec94bef2da185a6a3038fca87bfef6a3474c815a52bbd"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p001/paper3_plot_run.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/D_Ts_0p001_delta1/paper3_plot_run.m",
+    "sha256": "1487cf46f1d1ed2197ad1faea9bcb866571b3255e6b4c1ac8e27bdddcdc268ba"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p006/model.slx",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/A_Ts_0p006_delta1/model.slx",
+    "sha256": "268b127a3b1d8df6401ea1298a3ff97677c30a5d700b3fe0ac80cf94da896f18"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p006/leader.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/A_Ts_0p006_delta1/leader.m",
+    "sha256": "34e849824b890a970ce1f28623fe0a90ce055bf7ac2fe9223c84d197fde48b36"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p006/paper3_sampling_period.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/A_Ts_0p006_delta1/paper3_sampling_period.m",
+    "sha256": "55d6f5b37832c82cfa0d16d9f04682104076b00d2fc2719129edb4d7fdc0cc0c"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p006/controller_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/A_Ts_0p006_delta1/controller_F1.m",
+    "sha256": "af2f579c31aadcc24dd81d27c596cbc4517954ee82db8e92479b63f7bea8f9cf"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p006/controller_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/A_Ts_0p006_delta1/controller_F2.m",
+    "sha256": "33d3d04fa56899b969ffe4725d4f773ad6921b0187caeea9ebe22d7ebe7e3072"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p006/controller_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/A_Ts_0p006_delta1/controller_F3.m",
+    "sha256": "7911f6c56b655c22a0d208cc9a279bf9e019bbd219627046a117cf9cedb9d504"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p006/controller_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/A_Ts_0p006_delta1/controller_F4.m",
+    "sha256": "9784d7dc1c3469f67f47c5db85d711d380b12f50fb0d632e67d77081c523c131"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p006/estimator_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/A_Ts_0p006_delta1/estimator_F1.m",
+    "sha256": "0a63b0af2374836ae31189333e068e991f3b8000fd5a1c82fab94ba871ee8366"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p006/estimator_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/A_Ts_0p006_delta1/estimator_F2.m",
+    "sha256": "50d2b660a6df5d24aead3c7954e57d6d6e8fd4e30ffbddfc9a488bd55fe122e1"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p006/estimator_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/A_Ts_0p006_delta1/estimator_F3.m",
+    "sha256": "0e42589aac64fe541ac599d14a3df387f50d14cc661497954401208ec128d008"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p006/estimator_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/A_Ts_0p006_delta1/estimator_F4.m",
+    "sha256": "e49fd4098ed9823fd48e8d65503689a938b1bcbc3223d6e8fa0b24e7b524e4fa"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p006/system_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/A_Ts_0p006_delta1/system_F1.m",
+    "sha256": "634aa07f34afd521ff62ce5324f4e294ca5e933076cbe033d1ab141fa8a32894"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p006/system_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/A_Ts_0p006_delta1/system_F2.m",
+    "sha256": "688839942ce61ca605e7102accc942e08704850dec18bf77e4d9c08dbb33e395"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p006/system_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/A_Ts_0p006_delta1/system_F3.m",
+    "sha256": "bbbeb0f1a0294ac40c11e5171fc7a1b136d09b1d1b897856daf732326db0e700"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p006/system_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/A_Ts_0p006_delta1/system_F4.m",
+    "sha256": "6e1f0c2de5746f858dcec94bef2da185a6a3038fca87bfef6a3474c815a52bbd"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p006/paper3_plot_run.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/A_Ts_0p006_delta1/paper3_plot_run.m",
+    "sha256": "1487cf46f1d1ed2197ad1faea9bcb866571b3255e6b4c1ac8e27bdddcdc268ba"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p016/model.slx",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/B_Ts_0p016_delta1/model.slx",
+    "sha256": "268b127a3b1d8df6401ea1298a3ff97677c30a5d700b3fe0ac80cf94da896f18"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p016/leader.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/B_Ts_0p016_delta1/leader.m",
+    "sha256": "34e849824b890a970ce1f28623fe0a90ce055bf7ac2fe9223c84d197fde48b36"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p016/paper3_sampling_period.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/B_Ts_0p016_delta1/paper3_sampling_period.m",
+    "sha256": "723e337cff99f3d5155828a3a3482227ab53b477a280582cc4faf4dc9a745592"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p016/controller_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/B_Ts_0p016_delta1/controller_F1.m",
+    "sha256": "af2f579c31aadcc24dd81d27c596cbc4517954ee82db8e92479b63f7bea8f9cf"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p016/controller_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/B_Ts_0p016_delta1/controller_F2.m",
+    "sha256": "33d3d04fa56899b969ffe4725d4f773ad6921b0187caeea9ebe22d7ebe7e3072"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p016/controller_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/B_Ts_0p016_delta1/controller_F3.m",
+    "sha256": "7911f6c56b655c22a0d208cc9a279bf9e019bbd219627046a117cf9cedb9d504"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p016/controller_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/B_Ts_0p016_delta1/controller_F4.m",
+    "sha256": "9784d7dc1c3469f67f47c5db85d711d380b12f50fb0d632e67d77081c523c131"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p016/estimator_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/B_Ts_0p016_delta1/estimator_F1.m",
+    "sha256": "0a63b0af2374836ae31189333e068e991f3b8000fd5a1c82fab94ba871ee8366"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p016/estimator_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/B_Ts_0p016_delta1/estimator_F2.m",
+    "sha256": "50d2b660a6df5d24aead3c7954e57d6d6e8fd4e30ffbddfc9a488bd55fe122e1"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p016/estimator_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/B_Ts_0p016_delta1/estimator_F3.m",
+    "sha256": "0e42589aac64fe541ac599d14a3df387f50d14cc661497954401208ec128d008"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p016/estimator_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/B_Ts_0p016_delta1/estimator_F4.m",
+    "sha256": "e49fd4098ed9823fd48e8d65503689a938b1bcbc3223d6e8fa0b24e7b524e4fa"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p016/system_F1.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/B_Ts_0p016_delta1/system_F1.m",
+    "sha256": "634aa07f34afd521ff62ce5324f4e294ca5e933076cbe033d1ab141fa8a32894"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p016/system_F2.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/B_Ts_0p016_delta1/system_F2.m",
+    "sha256": "688839942ce61ca605e7102accc942e08704850dec18bf77e4d9c08dbb33e395"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p016/system_F3.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/B_Ts_0p016_delta1/system_F3.m",
+    "sha256": "bbbeb0f1a0294ac40c11e5171fc7a1b136d09b1d1b897856daf732326db0e700"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p016/system_F4.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/B_Ts_0p016_delta1/system_F4.m",
+    "sha256": "6e1f0c2de5746f858dcec94bef2da185a6a3038fca87bfef6a3474c815a52bbd"
+  },
+  {
+    "file": "sampling_comparison/Ts_0p016/paper3_plot_run.m",
+    "source": "02_Experiments/01_Matlab_Simulation/2026-10-19_case2/B_Ts_0p016_delta1/paper3_plot_run.m",
+    "sha256": "1487cf46f1d1ed2197ad1faea9bcb866571b3255e6b4c1ac8e27bdddcdc268ba"
+  }
+]

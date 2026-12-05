@@ -1,0 +1,92 @@
+function [sys,x0,str,ts] =system_F1(t,x,u,flag)
+% global tmp3;
+
+switch flag,
+  case 0,
+    [sys,x0,str,ts]=mdlInitializeSizes;
+  case 3,
+   sys=mdlOutputs(t,x,u);
+  case 1,
+    sys=mdlDerivatives(t,x,u);
+case {2,4,9},
+     sys = [];
+  otherwise
+    error(['Unhandled flag = ',num2str(flag)]);
+end
+% end csfunc
+%=============================================================================
+% mdlInitializeSizes
+% Return the sizes, initial conditions, and sample times for the S-function.
+%=============================================================================
+%
+function [sys,x0,str,ts]=mdlInitializeSizes
+sizes = simsizes;
+sizes.NumContStates  = 5;
+sizes.NumDiscStates  = 0;
+sizes.NumOutputs     = 5;
+sizes.NumInputs      = 2;
+sizes.DirFeedthrough = 0; % Outputs depend only on continuous states.
+sizes.NumSampleTimes = 1;
+sys = simsizes(sizes);
+x0  =[0 3.0 -1.5772064954 0 0];% [p_x p_y theta v omega]: outside hull, at rest
+str = [];
+ts  = [0 0];
+
+% end mdlInitializeSizes
+%
+%=============================================================================
+% mdlDerivatives
+% Return the derivatives for the continuous states.
+%=============================================================================
+%
+function sys=mdlDerivatives(t,x,u)
+%parameters
+mathfrakh=0.1;%
+a_v=0.4;
+a_w=0.2;
+b_v=1.13;
+b_w=1.05;
+c=0.1;
+varrho_r=0.8;
+varrho_l=0.7;
+additive_fault_scale=20; % Multiplier of F_1(t) in the dynamics.
+%states
+p=x(1:2);
+p_1=p(1);
+p_2=p(2);
+theta=x(3);
+eta=x(4:5);
+v=eta(1);
+w=eta(2);
+%input
+b_u_r=u(1);
+b_u_l=u(2);
+%the derivative of states
+J=[cos(theta), -mathfrakh*sin(theta);sin(theta), mathfrakh*cos(theta)];
+R=[a_v,0;0,a_w];
+B=[b_v,b_v;
+    b_w,-b_w];
+D=[varrho_r,0;
+    0,varrho_l];
+%v=eta(1);
+w=eta(2);
+b_u=[b_u_r;b_u_l];
+d_p=J*eta;
+d_theta=w;
+d_eta=-R*eta+B*D*b_u+[(c*sin(theta));0]+additive_fault_scale*[0.5+0.5*sin(t);0.6+0.2*cos(t)];
+% mdlDerivatives
+sys(1:2)=d_p;
+sys(3)=d_theta;
+sys(4:5)=d_eta;
+% end mdlDerivatives
+function sys=mdlOutputs(t,x,u)
+%states
+p=x(1:2);
+theta=x(3);
+eta=x(4:5);
+%mdlOutputs
+sys(1:2)=p;
+sys(3)=theta;
+sys(4:5)=eta;
+%end mdlOutputs
+
